@@ -35,3 +35,7 @@ Online Retail Dataset (Excel format).
 
 ## Developer
 Built as a learning and portfolio project.
+
+## Dashboard Preview
+
+![Smart Retail Analytics Dashboard](analytics/screenshots/dashboard.png)
